@@ -143,14 +143,4 @@ Vrinda-Store-Sales-Analysis/
 └── README.md
 ```
 
-## Author
-
-**Rishu Mehta**
-
-Aspiring Data Analyst | CSE (Data Science)
-
-**Tools:** Power BI | Excel | SQL | Python
-
----
-
 *This project was developed for learning and demonstrating practical data analytics and business intelligence skills.*
