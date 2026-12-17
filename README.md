@@ -133,13 +133,6 @@ Vrinda-Store-Sales-Analysis/
 ├── Dashboard/
 │   └── Vrinda_Store_Dashboard.pbix
 │
-├── Screenshots/
-│   ├── Sales_Overview.png
-│   ├── Customer_Insights.png
-│   ├── Product_Analysis.png
-│   ├── Geographical_Analysis.png
-│   └── Order_Channel_Analysis.png
-│
 └── README.md
 ```
 
